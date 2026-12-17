@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "C": 0.1,
+    "sha256": "a519d6e0f076003b2ae4a62d44772d527a4a54889a2641f0931b9ffae463b4ea",
+    "threshold": 0.6
+  },
+  "epoch": 120,
+  "messages": {
+    "control": false,
+    "gnn": true
+  },
+  "networks": {
+    "control-17": "4ca9e6fe6e1093a6e3762e799e22e60a9aa8d77237ce48fc3e7be7cece29f597",
+    "control-43": "d83b0a88d3e7145584966cc57ff137a16f038757ab733d2eb79c1d120a47376e",
+    "control-89": "b6b0429b689e1339799a1d2bb225879ac8093a373a455e1fc872b6c6b6537fcc",
+    "gnn-17": "3c100a439cefcc51a2d94fed9c0e7c57173e841cf58c71601351323449e23318",
+    "gnn-43": "81957d954a37804d4012ef381600521685845f1a7c6820fcba8b47c3e3797918",
+    "gnn-89": "429fe485fd22a643cce1461192eabdbeba66db30b72cf2a284ed3852ab839432"
+  },
+  "options": {
+    "epochs": [
+      15,
+      35,
+      70,
+      120
+    ],
+    "penalty": 0.0005,
+    "rate": 0.01,
+    "width": 32
+  },
+  "seeds": [
+    17,
+    43,
+    89
+  ],
+  "split_sha256": "8f86747e0a679870bb9069600a35af7b98ca45e707ae2965d4ac885c52a28384",
+  "thresholds": {
+    "control": 0.25,
+    "gnn": 0.5
+  }
+}
