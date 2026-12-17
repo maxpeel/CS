@@ -1,0 +1,6 @@
+time_raw,process,call,multiplicity
+41,p1,ZwOpenFile,1
+42,p1,ZwReadFile,3
+43,p1,ZwReadFile,1
+42,p2,ZwReadFile,2
+43,p2,ZwWriteFile,1

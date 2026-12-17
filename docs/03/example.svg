@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530"
+     role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+  <title id="title">Восемь вызовов, четыре связи</title>
+  <desc id="description">Учебный граф. p1 открывает файл один раз и читает четыре раза.
+    p2 читает два раза и пишет один раз. На оба процесса приходится шесть чтений.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="15"
+            markerHeight="15" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L14 7 L0 14 L3 7 Z" fill="#395a79"/>
+    </marker>
+  </defs>
+  <rect width="960" height="530" rx="16" fill="#f7f9fc"/>
+  <text x="44" y="54" font-size="32" font-weight="bold" fill="#142e48">Восемь вызовов, четыре связи</text>
+  <text x="44" y="88" font-size="19" fill="#425c73">Учебный запуск. Число на стрелке показывает, сколько раз процесс выполнил вызов.</text>
+  <g font-size="15" fill="#425c73" letter-spacing="1.6" font-weight="bold">
+    <text x="44" y="148">ПРОЦЕССЫ</text>
+    <text x="557" y="148">ТИПЫ ВЫЗОВОВ</text>
+    <text x="842" y="148">ВСЕГО</text>
+  </g>
+  <path d="M44 162 H916" stroke="#cbd7e4"/>
+  <g fill="none" stroke="#395a79" marker-end="url(#arrow)">
+    <path d="M153 243 L543 217" stroke-width="2.5"/>
+    <path d="M151 263 L543 323" stroke-width="6"/>
+    <path d="M151 404 L543 344" stroke-width="4"/>
+    <path d="M153 424 L543 450" stroke-width="2.5"/>
+  </g>
+  <g text-anchor="middle">
+    <g fill="#154772">
+      <circle cx="106" cy="250" r="48"/>
+      <circle cx="106" cy="417" r="48"/>
+    </g>
+    <g font-size="27" font-weight="bold" fill="#fff">
+      <text x="106" y="259" data-node="process">p1</text>
+      <text x="106" y="426" data-node="process">p2</text>
+    </g>
+    <g fill="#fff" stroke="#92a8bd" stroke-width="1.5">
+      <circle cx="341" cy="230.5" r="20"/>
+      <circle cx="341" cy="292" r="20"/>
+      <circle cx="341" cy="375" r="20"/>
+      <circle cx="341" cy="436.5" r="20"/>
+    </g>
+    <g font-size="21" font-weight="bold" fill="#142e48">
+      <text x="341" y="238" data-from="p1" data-to="ZwOpenFile">1</text>
+      <text x="341" y="299" data-from="p1" data-to="ZwReadFile">4</text>
+      <text x="341" y="382" data-from="p2" data-to="ZwReadFile">2</text>
+      <text x="341" y="444" data-from="p2" data-to="ZwWriteFile">1</text>
+    </g>
+    <g fill="#dff3ed" stroke="#69aa9a" stroke-width="1.5">
+      <rect x="557" y="182" width="227" height="70" rx="12"/>
+      <rect x="557" y="299" width="227" height="70" rx="12"/>
+      <rect x="557" y="415" width="227" height="70" rx="12"/>
+    </g>
+    <g font-size="23" font-weight="bold" fill="#105849">
+      <text x="670" y="225" data-node="call">ZwOpenFile</text>
+      <text x="670" y="342" data-node="call">ZwReadFile</text>
+      <text x="670" y="458" data-node="call">ZwWriteFile</text>
+    </g>
+    <path d="M815 182 V485" stroke="#cbd7e4" stroke-dasharray="4 5"/>
+    <g font-size="26" font-weight="bold" fill="#142e48">
+      <text x="873" y="226">1</text>
+      <text x="873" y="343">6</text>
+      <text x="873" y="459">1</text>
+    </g>
+  </g>
+</svg>
