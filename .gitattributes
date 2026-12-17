@@ -1,0 +1,3 @@
+* text eol=lf
+docs/02/files.json -text whitespace=cr-at-eol
+docs/02/emw_check.json -text whitespace=cr-at-eol

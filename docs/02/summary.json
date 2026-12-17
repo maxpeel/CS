@@ -1,0 +1,136 @@
+{
+  "runs": {
+    "before": 2050,
+    "after": 1497,
+    "decisions": {
+      "keep": 1497,
+      "no_metadata": 180,
+      "target_name_mismatch": 242,
+      "ambiguous_target": 67,
+      "target_unseen": 48,
+      "incomplete_files": 4,
+      "no_valid_events": 12
+    },
+    "line_counts": {
+      "fragments": 596282366,
+      "padding": 34283,
+      "missing_fields": 2745519,
+      "broken": 3046,
+      "method_mismatch": 0,
+      "invalid_pid": 0,
+      "blank_image": 18100645,
+      "ambiguous_pid": 14671884,
+      "valid": 560726989
+    },
+    "valid_in_rejected": 160630013,
+    "events_saved": 400096976,
+    "rows_saved": 80165900,
+    "unique_names": 1495,
+    "unique_normalized": 1497,
+    "with_ties": 1497,
+    "ambiguous_runs": 147,
+    "root_arg_matches": 1497,
+    "creation_args": 10745,
+    "distinct_endpoints_found": 5569,
+    "processes_min_median_max": [
+      22,
+      23,
+      95
+    ],
+    "events_min_median_max": [
+      54987,
+      188355,
+      2122267
+    ]
+  },
+  "classes": {
+    "0": {
+      "before": 1050,
+      "after": 918,
+      "decisions": {
+        "keep": 918,
+        "no_metadata": 28,
+        "target_name_mismatch": 65,
+        "ambiguous_target": 29,
+        "target_unseen": 9,
+        "incomplete_files": 1
+      },
+      "line_counts": {
+        "fragments": 301298315,
+        "padding": 16616,
+        "missing_fields": 1298700,
+        "broken": 2037,
+        "method_mismatch": 0,
+        "invalid_pid": 0,
+        "blank_image": 7213756,
+        "ambiguous_pid": 3246737,
+        "valid": 289520469
+      },
+      "valid_in_rejected": 28948380,
+      "events_saved": 260572089,
+      "rows_saved": 48796022,
+      "unique_names": 916,
+      "unique_normalized": 918,
+      "with_ties": 918,
+      "ambiguous_runs": 77,
+      "root_arg_matches": 918,
+      "creation_args": 4375,
+      "distinct_endpoints_found": 3756,
+      "processes_min_median_max": [
+        22,
+        23.0,
+        95
+      ],
+      "events_min_median_max": [
+        72955,
+        185891.5,
+        1729330
+      ]
+    },
+    "1": {
+      "before": 1000,
+      "after": 579,
+      "decisions": {
+        "keep": 579,
+        "target_name_mismatch": 177,
+        "ambiguous_target": 38,
+        "no_valid_events": 12,
+        "no_metadata": 152,
+        "target_unseen": 39,
+        "incomplete_files": 3
+      },
+      "line_counts": {
+        "fragments": 294984051,
+        "padding": 17667,
+        "missing_fields": 1446819,
+        "broken": 1009,
+        "method_mismatch": 0,
+        "invalid_pid": 0,
+        "blank_image": 10886889,
+        "ambiguous_pid": 11425147,
+        "valid": 271206520
+      },
+      "valid_in_rejected": 131681633,
+      "events_saved": 139524887,
+      "rows_saved": 31369878,
+      "unique_names": 579,
+      "unique_normalized": 579,
+      "with_ties": 579,
+      "ambiguous_runs": 70,
+      "root_arg_matches": 579,
+      "creation_args": 6370,
+      "distinct_endpoints_found": 1813,
+      "processes_min_median_max": [
+        22,
+        23,
+        52
+      ],
+      "events_min_median_max": [
+        54987,
+        189439,
+        2122267
+      ]
+    }
+  },
+  "call_types": 179
+}

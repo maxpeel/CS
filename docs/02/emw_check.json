@@ -1,0 +1,58 @@
+{
+  "columns": 216,
+  "csv_labels": {
+    "CLEAN": 2000,
+    "INFECTED": 937
+  },
+  "csv_unmatched": {
+    "CLEAN": 0,
+    "INFECTED": 25
+  },
+  "common_hex15_for_same_suffix": {
+    "INFECTED": 77
+  },
+  "logs": {
+    "CLEAN_idle": {
+      "header": 1000,
+      "blank": 2000,
+      "files": 1000,
+      "lines": 27393052,
+      "events": 27390042,
+      "unmapped_events": 0,
+      "counter_match": 1000,
+      "other": 10
+    },
+    "CLEAN_simulated": {
+      "header": 1000,
+      "blank": 2000,
+      "files": 1000,
+      "lines": 30695425,
+      "events": 30692418,
+      "unmapped_events": 0,
+      "counter_match": 1000,
+      "other": 7
+    },
+    "INFECTED_idle": {
+      "header": 467,
+      "blank": 934,
+      "files": 467,
+      "lines": 1164553683,
+      "events": 1164547070,
+      "unmapped_events": 0,
+      "counter_match": 456,
+      "other": 5212,
+      "unmatched": 11
+    },
+    "INFECTED_simulated": {
+      "header": 467,
+      "blank": 932,
+      "files": 467,
+      "lines": 1059967969,
+      "events": 1059961341,
+      "unmapped_events": 0,
+      "counter_match": 456,
+      "other": 5229,
+      "unmatched": 11
+    }
+  }
+}

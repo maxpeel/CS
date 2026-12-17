@@ -1,0 +1,67 @@
+{
+  "KernelDriver.7z": {
+    "sha256": "be1127bf8b4d22aac432e0bc9fb2de60dac681571c433529a3ce96a98e2dbfba",
+    "size": 434907463,
+    "url": "https://zenodo.org/records/1203289/files/KernelDriver.7z?download=1"
+  },
+  "dataset.z01": {
+    "sha256": "790154bd75cdc94bf3160fad23e865307ebe68be1b243611ade2b71b34f5b716",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z01"
+  },
+  "dataset.z02": {
+    "sha256": "98b0cea72387e0cfd276535db35c0cf930a5ba7172041b746954870536b95891",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z02"
+  },
+  "dataset.z03": {
+    "sha256": "3f9c6106f833b85935d69a8af7892e87b9d45644a87f2d53b4a79abaefb12ed0",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z03"
+  },
+  "dataset.z04": {
+    "sha256": "d0ce98566966e0b01165cba472096b31b151280b797b0f4031f7ee72a039d4d3",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z04"
+  },
+  "dataset.z05": {
+    "sha256": "956850cfdaeb76ac17d5646bfca03fe0a317c3f68aae4cf0cfcb90f6465e422e",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z05"
+  },
+  "dataset.z06": {
+    "sha256": "4ecff4e346563325a82d5049d6c93b7a1c46e2ac1d509bfa1c65ddc944e0266e",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z06"
+  },
+  "dataset.z07": {
+    "sha256": "f81c46b9aaa1d8c598a71217ec4ea0580b92b541203b328a4d5e29dc10cfcd39",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z07"
+  },
+  "dataset.z08": {
+    "sha256": "e55ed0d48ac407cce52445c2ecc67885aacc5616568f2658117bafcfb16673a7",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z08"
+  },
+  "dataset.z09": {
+    "sha256": "a0a51ddaedb2a9e25945ba15023aa462f039812f223a0c88bbb9bd9af3e5f23b",
+    "size": 104857600,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.z09"
+  },
+  "dataset.zip": {
+    "sha256": "82bf6cb527c530792e4dae45b6f7018b9d6a06256fff10316916cfffe2e0f6bc",
+    "size": 58212654,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/systemcall_traces/dataset.zip"
+  },
+  "ebpf_malware.csv": {
+    "sha256": "74a8125ed1693ff595d1042ac84728bab3c9e1144942abbb9675ca892e89dfbc",
+    "size": 1664879,
+    "url": "https://raw.githubusercontent.com/Javadkamyabi/ebpf-malware-dataset/0bf5a373505cee1586561ada386847e5a4fa4d02/ebpf_malware.csv"
+  },
+  "syscall_64.tbl": {
+    "sha256": "980ce3115028c71c5618e7864d262017bde8103bcfe7b413147a14fd312c92ac",
+    "size": 15472,
+    "url": "https://raw.githubusercontent.com/torvalds/linux/v6.11/arch/x86/entry/syscalls/syscall_64.tbl"
+  }
+}
