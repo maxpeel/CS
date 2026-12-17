@@ -1,0 +1,67 @@
+{
+  "audit": {
+    "close": 2449,
+    "digest_unique": 1497,
+    "equal_counts": 0,
+    "groups": 1189,
+    "largest": 127,
+    "mixed_pairs": 34,
+    "pairs": 1119756,
+    "sample_key_unique": 1495,
+    "sensitivity": {
+      "0.001": 556,
+      "0.005": 17159
+    }
+  },
+  "limit": 0.002,
+  "seed": 413,
+  "split_sha256": "8f86747e0a679870bb9069600a35af7b98ca45e707ae2965d4ac885c52a28384",
+  "test": {
+    "classes": {
+      "0": 182,
+      "1": 115
+    },
+    "groups": 257,
+    "n": 297,
+    "sources": {
+      "ProcessIdClean": 64,
+      "ProcessIdCleanHippo": 57,
+      "ProcessIdCleanPippo": 15,
+      "ProcessIdCleanZero": 46,
+      "ProcessIdVirusShare1000": 60,
+      "ProcessIdVirusShare500": 55
+    }
+  },
+  "train": {
+    "classes": {
+      "0": 552,
+      "1": 349
+    },
+    "groups": 689,
+    "n": 901,
+    "sources": {
+      "ProcessIdClean": 194,
+      "ProcessIdCleanHippo": 173,
+      "ProcessIdCleanPippo": 47,
+      "ProcessIdCleanZero": 138,
+      "ProcessIdVirusShare1000": 181,
+      "ProcessIdVirusShare500": 168
+    }
+  },
+  "validation": {
+    "classes": {
+      "0": 184,
+      "1": 115
+    },
+    "groups": 243,
+    "n": 299,
+    "sources": {
+      "ProcessIdClean": 65,
+      "ProcessIdCleanHippo": 58,
+      "ProcessIdCleanPippo": 15,
+      "ProcessIdCleanZero": 46,
+      "ProcessIdVirusShare1000": 60,
+      "ProcessIdVirusShare500": 55
+    }
+  }
+}
