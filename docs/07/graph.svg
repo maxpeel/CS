@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="516" viewBox="0 0 960 516" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Граф системных вызовов</title>
+<desc id="desc">Процессов 2   ·   Типов вызовов 3   ·   Рёбер 4   ·   Событий 8. Числа у узлов показывают суммы событий, на стрелках указаны веса рёбер.</desc>
+<rect x="0" y="0" width="960" height="516" rx="0" fill="#f8fafc"/>
+<text x="40" y="48" text-anchor="start" fill="#102f46" font-size="31" font-weight="700">Граф системных вызовов</text>
+<text x="40" y="80" text-anchor="start" fill="#426076" font-size="18" font-weight="400">Процессов 2   ·   Типов вызовов 3   ·   Рёбер 4   ·   Событий 8</text>
+<rect x="40" y="100" width="880" height="1" rx="0" fill="#c6d7e2"/>
+<text x="40" y="131" text-anchor="start" fill="#426076" font-size="15" font-weight="700">ПРОЦЕСС</text>
+<text x="532" y="131" text-anchor="start" fill="#426076" font-size="15" font-weight="700">ТИП ВЫЗОВА</text>
+<text x="904" y="131" text-anchor="end" fill="#426076" font-size="15" font-weight="700">ВСЕГО</text>
+<rect x="40" y="189" width="160" height="64" rx="10" fill="#102f46"/>
+<text x="60" y="228" text-anchor="start" fill="white" font-size="21" font-weight="700">p1</text>
+<text x="182" y="228" text-anchor="end" fill="#b2f3e3" font-size="19" font-weight="700">5</text>
+<rect x="40" y="339" width="160" height="64" rx="10" fill="#102f46"/>
+<text x="60" y="378" text-anchor="start" fill="white" font-size="21" font-weight="700">p2</text>
+<text x="182" y="378" text-anchor="end" fill="#b2f3e3" font-size="19" font-weight="700">3</text>
+<rect x="532" y="164" width="388" height="64" rx="10" fill="#dcf3ef"/>
+<text x="552" y="203" text-anchor="start" fill="#006b65" font-size="20" font-weight="700">ZwOpenFile</text>
+<text x="900" y="203" text-anchor="end" fill="#006b65" font-size="20" font-weight="700">1</text>
+<rect x="532" y="264" width="388" height="64" rx="10" fill="#dcf3ef"/>
+<text x="552" y="303" text-anchor="start" fill="#006b65" font-size="20" font-weight="700">ZwReadFile</text>
+<text x="900" y="303" text-anchor="end" fill="#006b65" font-size="20" font-weight="700">6</text>
+<rect x="532" y="364" width="388" height="64" rx="10" fill="#dcf3ef"/>
+<text x="552" y="403" text-anchor="start" fill="#006b65" font-size="20" font-weight="700">ZwWriteFile</text>
+<text x="900" y="403" text-anchor="end" fill="#006b65" font-size="20" font-weight="700">1</text>
+<path d="M200 211 C366 211 382 196 516 196" fill="none" stroke="#006b65" stroke-width="3"/>
+<path d="M514 188 l16 8 -16 8 Z" fill="#006b65"/>
+<rect x="344" y="186" width="44" height="34" rx="10" fill="white"/>
+<text x="366" y="210" text-anchor="middle" fill="#006b65" font-size="20" font-weight="700">1</text>
+<path d="M200 231 C366 231 382 286 516 286" fill="none" stroke="#006b65" stroke-width="5"/>
+<path d="M514 278 l16 8 -16 8 Z" fill="#006b65"/>
+<rect x="344" y="241" width="44" height="34" rx="10" fill="white"/>
+<text x="366" y="265" text-anchor="middle" fill="#006b65" font-size="20" font-weight="700">4</text>
+<path d="M200 361 C366 361 382 306 516 306" fill="none" stroke="#006b65" stroke-width="4"/>
+<path d="M514 298 l16 8 -16 8 Z" fill="#006b65"/>
+<rect x="344" y="316" width="44" height="34" rx="10" fill="white"/>
+<text x="366" y="340" text-anchor="middle" fill="#006b65" font-size="20" font-weight="700">2</text>
+<path d="M200 381 C366 381 382 396 516 396" fill="none" stroke="#006b65" stroke-width="3"/>
+<path d="M514 388 l16 8 -16 8 Z" fill="#006b65"/>
+<rect x="344" y="371" width="44" height="34" rx="10" fill="white"/>
+<text x="366" y="395" text-anchor="middle" fill="#006b65" font-size="20" font-weight="700">1</text>
+<rect x="40" y="452" width="880" height="1" rx="0" fill="#c6d7e2"/>
+<text x="40" y="489" text-anchor="start" fill="#426076" font-size="18" font-weight="400">Числа у узлов показывают суммы событий, на стрелках указаны веса рёбер.</text>
+</svg>
